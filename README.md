@@ -16,6 +16,8 @@
 本プロジェクトは [MIT License](LICENSE) の下で公開されています。
 詳細は LICENSE ファイルを参照してください。
 
+同梱している部品のライセンス原文は [licenses](licenses) フォルダーにあります。配布している exe の中にも同じものが入っています。
+
 ## 更新履歴
 
 [version_history.txt](version_history.txt) を参照してください。

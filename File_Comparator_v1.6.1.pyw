@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-# バージョン: v1.6.0
+# バージョン: v1.6.1
 # 作成日: 2026-07-09
 """
-File Comparison Tool (GUI Version) v1.6.0
+File Comparison Tool (GUI Version) v1.6.1
 
 指定された「元フォルダ」と「比較先フォルダ」を比較します。
 Windows版Google Drive（ファイルストリーム）での使用を想定し、
@@ -49,7 +49,7 @@ except (ImportError, AttributeError):
 LOG_FILENAME = "comparison_result_log.txt"
 CONFIG_FILENAME = "config.json"
 GITHUB_REPO = "kazu-1234/file_comparator" # GitHubリポジトリ名 (ユーザー名/リポジトリ名)
-CURRENT_VERSION = "v1.6.0" # 現在のバージョン
+CURRENT_VERSION = "v1.6.1" # 現在のバージョン
 
 # --- ツールチップクラス ---
 class ToolTip:
